@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.2.3"
   latestRelease: "v2.2.3"
   latestPrerelease: "v2.0.0-rc.1"
-  collectedAt: 2026-12-02T21:24:41Z
+  collectedAt: 2026-12-04T01:09:11Z
 timeline:
   created: 2026-01-18
   lastCommit: 2026-11-20
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-10-01
   lastPrerelease: 2026-05-25
 popularity:
-  star: 315247
-  watcher: 1555
-  fork: 46207
+  star: 315960
+  watcher: 1558
+  fork: 46296
   release: 19
   contributor: 521
-  pullRequest: 2874
-  issue: 1005
+  pullRequest: 2884
+  issue: 1008
 language:
   JavaScript: 13519107
   Rust: 1986376
@@ -37,63 +37,63 @@ language:
 totalBytes: 17895218
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
-    mergedPR: 109
-    openPR: 121
-    closedIssue: 20
+    mergedPR: 93
+    openPR: 131
+    closedIssue: 16
     openIssue: 52
     commit: 240
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
-    mergedPR: 299
-    openPR: 130
-    closedIssue: 107
-    openIssue: 83
+    mergedPR: 297
+    openPR: 140
+    closedIssue: 103
+    openIssue: 84
     commit: 1098
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 3
-    mergedPR: 456
-    openPR: 138
-    closedIssue: 183
-    openIssue: 93
+    mergedPR: 444
+    openPR: 148
+    closedIssue: 177
+    openIssue: 95
     commit: 1629
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 6
-    mergedPR: 766
-    openPR: 149
+    mergedPR: 752
+    openPR: 159
     closedIssue: 311
-    openIssue: 113
+    openIssue: 116
     commit: 2291
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 19
     mergedPR: 1504
-    openPR: 149
+    openPR: 159
     closedIssue: 890
-    openIssue: 114
+    openIssue: 117
     commit: 4132
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 19
     mergedPR: 1504
-    openPR: 149
+    openPR: 159
     closedIssue: 890
-    openIssue: 114
+    openIssue: 117
     commit: 5174
 total:
   release: 19
   mergedPR: 1509
-  openPR: 149
+  openPR: 159
   closedIssue: 891
-  openIssue: 114
+  openIssue: 117
   commit: 5174
 ---
 path: /home/runner/.x-repo/github.com/affaan-m/ECC
-collectedAt: 2026-12-02T21:24:49Z
+collectedAt: 2026-12-04T01:09:19Z
 loc:
   JavaScript:
     code: 287003
