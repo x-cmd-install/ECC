@@ -14,13 +14,13 @@ x install ECC
 
 ## Code insight
 
-Total: **444,741** lines of code across **1718** files in the top 5 languages.
+Total: **447,157** lines of code across **1723** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 304,356 | 17,159 | 30,108 | 1235 |
+| JavaScript | 306,764 | 17,316 | 30,267 | 1240 |
 | Rust | 51,862 | 98 | 4,294 | 17 |
-| Python | 44,432 | 1,853 | 7,336 | 207 |
+| Python | 44,438 | 1,855 | 7,336 | 207 |
 | Json | 35,525 | 0 | 0 | 231 |
 | Sh | 5,013 | 980 | 747 | 28 |
 
@@ -33,26 +33,26 @@ Total: **444,741** lines of code across **1718** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.2.3` (2026-10-01)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 
 ## Popularity
 
-- **Stars**: 325,231 · **Forks**: 47,562 · **Open issues**: 1,038 · **Contributors**: 575
+- **Stars**: 325,842 · **Forks**: 47,625 · **Open issues**: 1,039 · **Contributors**: 581
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 1589 · **Open PRs**: 91 · **Closed issues**: 923 · **Open issues**: 115 · **Commits**: 5737
+- **Releases**: 19 · **Merged PRs**: 1616 · **Open PRs**: 87 · **Closed issues**: 923 · **Open issues**: 116 · **Commits**: 5854
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 71 | 49 | 21 | 33 | 413 |
-| last60d | 2026-10-21 | 0 | 272 | 68 | 103 | 70 | 1048 |
-| 90d | 2026-09-21 | 2 | 423 | 77 | 160 | 85 | 1874 |
-| last180d | 2026-06-23 | 5 | 759 | 91 | 301 | 114 | 2606 |
-| 360d | 2025-12-25 | 19 | 1584 | 91 | 922 | 115 | 4562 |
-| last720d | 2024-12-30 | 19 | 1584 | 91 | 922 | 115 | 5737 |
+| 30d | 2026-11-21 | 0 | 95 | 45 | 21 | 32 | 397 |
+| last60d | 2026-10-22 | 0 | 291 | 64 | 101 | 71 | 992 |
+| 90d | 2026-09-22 | 2 | 448 | 72 | 158 | 86 | 1853 |
+| last180d | 2026-06-24 | 5 | 781 | 87 | 301 | 115 | 2670 |
+| 360d | 2025-12-26 | 19 | 1611 | 87 | 922 | 116 | 4647 |
+| last720d | 2024-12-31 | 19 | 1611 | 87 | 922 | 116 | 5854 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ECC lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:44:23Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:15:17Z._
