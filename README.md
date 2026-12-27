@@ -37,22 +37,22 @@ Total: **450,791** lines of code across **1730** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 329,085 · **Forks**: 47,964 · **Open issues**: 1,045 · **Contributors**: 587
+- **Stars**: 329,865 · **Forks**: 48,066 · **Open issues**: 1,048 · **Contributors**: 587
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 1642 · **Open PRs**: 146 · **Closed issues**: 923 · **Open issues**: 122 · **Commits**: 5971
+- **Releases**: 19 · **Merged PRs**: 1642 · **Open PRs**: 164 · **Closed issues**: 923 · **Open issues**: 125 · **Commits**: 5971
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 109 | 103 | 16 | 31 | 493 |
-| last60d | 2026-10-27 | 0 | 288 | 123 | 57 | 76 | 1088 |
-| 90d | 2026-09-27 | 2 | 461 | 129 | 152 | 92 | 1948 |
-| last180d | 2026-06-29 | 5 | 787 | 145 | 297 | 120 | 2765 |
-| 360d | 2025-12-31 | 19 | 1637 | 146 | 922 | 122 | 4742 |
-| last720d | 2025-01-05 | 19 | 1637 | 146 | 922 | 122 | 5971 |
+| 30d | 2026-11-27 | 0 | 107 | 118 | 15 | 32 | 493 |
+| last60d | 2026-10-28 | 0 | 279 | 141 | 52 | 76 | 1088 |
+| 90d | 2026-09-28 | 2 | 454 | 147 | 152 | 95 | 1948 |
+| last180d | 2026-06-30 | 5 | 777 | 163 | 296 | 123 | 2765 |
+| 360d | 2026-01-01 | 19 | 1637 | 164 | 922 | 125 | 4742 |
+| last720d | 2025-01-06 | 19 | 1637 | 164 | 922 | 125 | 5971 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ECC lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:38:22Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:29:19Z._
