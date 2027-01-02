@@ -2,12 +2,12 @@ about:
   description: "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
   license: MIT
   homepage: https://ecc.tools
-  head: 7764fe5
+  head: d2ea884
   archived: false
   latestVersion: "v2.2.3"
   latestRelease: "v2.2.3"
   latestPrerelease: "v2.0.0-rc.1"
-  collectedAt: 2027-01-01T06:30:49Z
+  collectedAt: 2027-01-02T05:51:42Z
 timeline:
   created: 2026-01-18
   lastCommit: 2027-01-01
@@ -15,16 +15,16 @@ timeline:
   lastRelease: 2026-10-01
   lastPrerelease: 2026-05-25
 popularity:
-  star: 332799
-  watcher: 1608
-  fork: 48409
+  star: 333252
+  watcher: 1613
+  fork: 48488
   release: 19
-  contributor: 602
-  pullRequest: 3275
-  issue: 1060
+  contributor: 608
+  pullRequest: 3296
+  issue: 1065
 language:
-  JavaScript: 14955737
-  Python: 2155517
+  JavaScript: 15103583
+  Python: 2186859
   Rust: 1996550
   Shell: 294372
   TypeScript: 143888
@@ -34,84 +34,84 @@ language:
   CSS: 8074
   PowerShell: 2752
   Dockerfile: 2586
-totalBytes: 19592514
+totalBytes: 19771702
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 131
-    openPR: 171
-    closedIssue: 18
-    openIssue: 34
-    commit: 541
+    mergedPR: 136
+    openPR: 179
+    closedIssue: 19
+    openIssue: 36
+    commit: 590
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 273
-    openPR: 197
-    closedIssue: 54
+    mergedPR: 272
+    openPR: 206
+    closedIssue: 53
     openIssue: 76
-    commit: 1032
+    commit: 1081
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
-    mergedPR: 463
-    openPR: 201
-    closedIssue: 152
-    openIssue: 96
-    commit: 1843
+    mergedPR: 468
+    openPR: 210
+    closedIssue: 150
+    openIssue: 99
+    commit: 1892
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 5
-    mergedPR: 787
-    openPR: 217
-    closedIssue: 298
-    openIssue: 124
-    commit: 2822
+    mergedPR: 784
+    openPR: 225
+    closedIssue: 297
+    openIssue: 127
+    commit: 2871
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 19
-    mergedPR: 1668
-    openPR: 218
-    closedIssue: 932
-    openIssue: 127
-    commit: 4852
+    mergedPR: 1674
+    openPR: 226
+    closedIssue: 934
+    openIssue: 130
+    commit: 4901
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 19
-    mergedPR: 1668
-    openPR: 218
-    closedIssue: 932
-    openIssue: 127
-    commit: 6104
+    mergedPR: 1674
+    openPR: 226
+    closedIssue: 934
+    openIssue: 130
+    commit: 6157
 total:
   release: 19
-  mergedPR: 1671
-  openPR: 218
-  closedIssue: 933
-  openIssue: 127
-  commit: 6104
+  mergedPR: 1677
+  openPR: 226
+  closedIssue: 935
+  openIssue: 130
+  commit: 6157
 ---
 path: /home/runner/.x-repo/github.com/affaan-m/ECC
-collectedAt: 2027-01-01T06:30:56Z
+collectedAt: 2027-01-02T05:51:49Z
 loc:
   JavaScript:
-    code: 313751
-    comments: 18097
-    blanks: 30581
-    files: 1250
+    code: 316040
+    comments: 18241
+    blanks: 30779
+    files: 1255
   Rust:
     code: 51862
     comments: 98
     blanks: 4294
     files: 17
   Python:
-    code: 44605
-    comments: 1857
-    blanks: 7349
-    files: 208
+    code: 45276
+    comments: 1864
+    blanks: 7509
+    files: 213
   Json:
-    code: 35557
+    code: 35570
     comments: 0
     blanks: 0
     files: 231
@@ -126,7 +126,7 @@ loc:
     blanks: 160
     files: 6
   Yaml:
-    code: 504
+    code: 505
     comments: 6
     blanks: 12
     files: 11
@@ -192,19 +192,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 253176
-    blanks: 99812
-    files: 2842
+    comments: 253342
+    blanks: 99866
+    files: 2843
   Text:
     code: 0
     comments: 113
     blanks: 26
     files: 9
 total:
-  code: 576905
-  comments: 301864
-  blanks: 167440
-  files: 4641
+  code: 579998
+  comments: 302183
+  blanks: 167871
+  files: 4652
 ---
 
 ---

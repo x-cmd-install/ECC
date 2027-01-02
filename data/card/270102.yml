@@ -1,0 +1,210 @@
+about:
+  description: "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+  license: MIT
+  homepage: https://ecc.tools
+  head: d2ea884
+  archived: false
+  latestVersion: "v2.2.3"
+  latestRelease: "v2.2.3"
+  latestPrerelease: "v2.0.0-rc.1"
+  collectedAt: 2027-01-02T05:51:42Z
+timeline:
+  created: 2026-01-18
+  lastCommit: 2027-01-01
+  lastVersion: 2026-10-01
+  lastRelease: 2026-10-01
+  lastPrerelease: 2026-05-25
+popularity:
+  star: 333252
+  watcher: 1613
+  fork: 48488
+  release: 19
+  contributor: 608
+  pullRequest: 3296
+  issue: 1065
+language:
+  JavaScript: 15103583
+  Python: 2186859
+  Rust: 1996550
+  Shell: 294372
+  TypeScript: 143888
+  PLpgSQL: 16131
+  Lua: 8536
+  Swift: 8371
+  CSS: 8074
+  PowerShell: 2752
+  Dockerfile: 2586
+totalBytes: 19771702
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 136
+    openPR: 179
+    closedIssue: 19
+    openIssue: 36
+    commit: 590
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 272
+    openPR: 206
+    closedIssue: 53
+    openIssue: 76
+    commit: 1081
+  last90d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 468
+    openPR: 210
+    closedIssue: 150
+    openIssue: 99
+    commit: 1892
+  last180d:
+    since: 2026-07-06
+    release: 5
+    mergedPR: 784
+    openPR: 225
+    closedIssue: 297
+    openIssue: 127
+    commit: 2871
+  last360d:
+    since: 2026-01-07
+    release: 19
+    mergedPR: 1674
+    openPR: 226
+    closedIssue: 934
+    openIssue: 130
+    commit: 4901
+  last720d:
+    since: 2025-01-12
+    release: 19
+    mergedPR: 1674
+    openPR: 226
+    closedIssue: 934
+    openIssue: 130
+    commit: 6157
+total:
+  release: 19
+  mergedPR: 1677
+  openPR: 226
+  closedIssue: 935
+  openIssue: 130
+  commit: 6157
+---
+path: /home/runner/.x-repo/github.com/affaan-m/ECC
+collectedAt: 2027-01-02T05:51:49Z
+loc:
+  JavaScript:
+    code: 316040
+    comments: 18241
+    blanks: 30779
+    files: 1255
+  Rust:
+    code: 51862
+    comments: 98
+    blanks: 4294
+    files: 17
+  Python:
+    code: 45276
+    comments: 1864
+    blanks: 7509
+    files: 213
+  Json:
+    code: 35570
+    comments: 0
+    blanks: 0
+    files: 231
+  Sh:
+    code: 5021
+    comments: 980
+    blanks: 747
+    files: 28
+  TypeScript:
+    code: 577
+    comments: 329
+    blanks: 160
+    files: 6
+  Yaml:
+    code: 505
+    comments: 6
+    blanks: 12
+    files: 11
+  Sql:
+    code: 391
+    comments: 54
+    blanks: 33
+    files: 5
+  Tsx:
+    code: 342
+    comments: 6
+    blanks: 33
+    files: 3
+  PowerShell:
+    code: 305
+    comments: 80
+    blanks: 46
+    files: 3
+  Bash:
+    code: 276
+    comments: 94
+    blanks: 36
+    files: 2
+  Swift:
+    code: 225
+    comments: 4
+    blanks: 29
+    files: 1
+  Css:
+    code: 204
+    comments: 60
+    blanks: 42
+    files: 2
+  Lua:
+    code: 196
+    comments: 8
+    blanks: 0
+    files: 4
+  Svg:
+    code: 193
+    comments: 0
+    blanks: 0
+    files: 10
+  Toml:
+    code: 144
+    comments: 16
+    blanks: 32
+    files: 5
+  Ruby:
+    code: 117
+    comments: 18
+    blanks: 29
+    files: 1
+  Dockerfile:
+    code: 53
+    comments: 0
+    blanks: 10
+    files: 2
+  Html:
+    code: 28
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 253342
+    blanks: 99866
+    files: 2843
+  Text:
+    code: 0
+    comments: 113
+    blanks: 26
+    files: 9
+total:
+  code: 579998
+  comments: 302183
+  blanks: 167871
+  files: 4652
+---
+
+---
